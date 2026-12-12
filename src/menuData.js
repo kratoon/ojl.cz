@@ -276,13 +276,13 @@ let menu = [
     null,
     'pivo',
     {
-        name: 'svijanský máz 11º',
+        name: 'svijanský rytíř 12º',
         desc: 'čepované',
         quantity: '0.5 l',
         price: 39
     },
     {
-        name: 'svijanský máz 11º',
+        name: 'svijanský rytíř 12º',
         desc: 'čepované',
         quantity: '0.3 l',
         price: 25
@@ -294,7 +294,7 @@ let menu = [
     },
     'stáčená vína',
     {
-        name: 'cabernet sauvignon rosé',
+        name: 'scheurebe',
         quantity: '0.1 l',
         price: 18
     },
