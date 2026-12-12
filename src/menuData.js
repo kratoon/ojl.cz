@@ -366,7 +366,7 @@ let menu = [
         price2: 15
     },
     {
-        name: 'peprmint likér',
+        name: 'peprmint / modrý likér',
         price: 35,
         price2: 20
     },
